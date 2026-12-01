@@ -4425,10 +4425,10 @@ xtend@^4.0.0, xtend@^4.0.1:
   resolved "https://registry.yarnpkg.com/xtend/-/xtend-4.0.2.tgz#bb72779f5fa465186b1f438f674fa347fdb5db54"
   integrity sha512-LKYU1iAXJXUgAXn9URjiu+MWhyUXHsvfp7mcuYm9dSUKK0/CjtrUwFAxD82/mCWbtLsGjFIad0wIsod4zrTAEQ==
 
-zenn-cli@^0.5.16:
-  version "0.5.16"
-  resolved "https://registry.yarnpkg.com/zenn-cli/-/zenn-cli-0.5.16.tgz#5651045b322875a7a24d9df99d843ab7884c132e"
-  integrity sha512-2BtTi46yLr5s6aczxk2Ul7Guc6tlc9u8Wtxe54V1oOAUWcSRMS7CamhUopUpIBn+xzR6s7J+6Mhil0OwEbQoFA==
+zenn-cli@^0.5.17:
+  version "0.5.17"
+  resolved "https://registry.yarnpkg.com/zenn-cli/-/zenn-cli-0.5.17.tgz#f9f7436e850a4cc87f8d956498da03e1aa408a8f"
+  integrity sha512-5VU3mAqXkZfuSnRc6Ze90mJHJLOrLtWS8uxFV3RF3NWPcjB5QfAQqtG9z7gfhp0KDXXM7VdbgyhEqPzn+v9oCQ==
   dependencies:
     "@ai-sdk/amazon-bedrock" "^5.0.123"
     "@ai-sdk/anthropic" "^4.0.87"
@@ -4458,13 +4458,13 @@ zenn-cli@^0.5.16:
     open "^11.0.4"
     package-manager-detector "^1.6.0"
     ws "^8.18.3"
-    zenn-markdown-html "0.5.16"
+    zenn-markdown-html "0.5.17"
     zod "^4.6.7"
 
-zenn-markdown-html@0.5.16:
-  version "0.5.16"
-  resolved "https://registry.yarnpkg.com/zenn-markdown-html/-/zenn-markdown-html-0.5.16.tgz#cb262b227c161439004bf7b4bef5ca94c802eb43"
-  integrity sha512-CmCZZ9na8rjAOlFXWse88CQ+64EQQjs35CBhv/yc+GAUFIYxcyrwzf62SR5AdBQFJ/SjwY6aevpv+PvQsNoExw==
+zenn-markdown-html@0.5.17:
+  version "0.5.17"
+  resolved "https://registry.yarnpkg.com/zenn-markdown-html/-/zenn-markdown-html-0.5.17.tgz#c2821af17c49d896a57b81c6b7730f3e937bf05a"
+  integrity sha512-HSQ09hNAunY5lq3+HqLt8oYy04fieb5bj1Ia20sP/uRSgXzSsMKFmrAKBR8LawB9TLLzdokI482kVI3hBTw0+w==
   dependencies:
     cheerio "1.2.0"
     markdown-it "^15.0.3"
