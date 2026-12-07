@@ -23,7 +23,7 @@
     "zenn-cli": "^0.5.18"
   },
   "devDependencies": {
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "secretlint": "^14.1.0",
     "textlint": "^16.1.4",
     "textlint-rule-preset-ja-technical-writing": "^12.1.0",
