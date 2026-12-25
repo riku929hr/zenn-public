@@ -2784,10 +2784,10 @@ markdown-table@^2.0.0:
   dependencies:
     repeat-string "^1.0.0"
 
-match-index@^1.0.1, match-index@^1.0.3:
-  version "1.0.3"
-  resolved "https://registry.yarnpkg.com/match-index/-/match-index-1.0.3.tgz#752ec60c6586ea5dd440d5e62cfbff25838c071a"
-  integrity sha512-1XjyBWqCvEFFUDW/MPv0RwbITRD4xQXOvKoPYtLDq8IdZTfdF/cQSo5Yn4qvhfSSZgjgkTFsqJD2wOUG4ovV8Q==
+match-index@^1.0.1, match-index@^1.0.3, match-index@^1.0.4:
+  version "1.0.4"
+  resolved "https://registry.yarnpkg.com/match-index/-/match-index-1.0.4.tgz#286dce018b8f4948bb995f52421517fd5066e049"
+  integrity sha512-19YL6AzgZmZSu/mJvPr3GPH13Lgu7+wXpzKVVzHdOSMUVBPUq6kI2FfPW2h5wsqtArk4Z4vDCHgi/53+8MqbtQ==
   dependencies:
     regexp.prototype.flags "^1.1.1"
 
@@ -3837,16 +3837,7 @@ textextensions@^6.11.0:
   dependencies:
     editions "^6.21.0"
 
-textlint-rule-helper@^2.0.0, textlint-rule-helper@^2.1.1, textlint-rule-helper@^2.2.4, textlint-rule-helper@^2.3.0, textlint-rule-helper@^2.3.1:
-  version "2.3.1"
-  resolved "https://registry.yarnpkg.com/textlint-rule-helper/-/textlint-rule-helper-2.3.1.tgz#d2b82dbd46f25694fd315cbee46479bb545af87f"
-  integrity sha512-b1bijvyiUmKinfFE5hkQMSXs3Ky8jyZ3Y6SOoTRJKV9HLL2LWUVFAUezO7z4FpAkVvYruDYWCwA5qWV8GmvyUw==
-  dependencies:
-    "@textlint/ast-node-types" "^13.4.1"
-    structured-source "^4.0.0"
-    unist-util-visit "^2.0.3"
-
-textlint-rule-helper@^2.6.0:
+textlint-rule-helper@^2.0.0, textlint-rule-helper@^2.1.1, textlint-rule-helper@^2.2.4, textlint-rule-helper@^2.3.0, textlint-rule-helper@^2.3.1, textlint-rule-helper@^2.6.0:
   version "2.6.0"
   resolved "https://registry.yarnpkg.com/textlint-rule-helper/-/textlint-rule-helper-2.6.0.tgz#93021bf5c03d0aea61c68f879786baae0e2bf5ad"
   integrity sha512-xmMYSJKI/LVKyEcda275/PyqR3NbHQwWGO+DOQuE7fOhZenaonV9ocptW7/Qj4vwI52YRyOYzTdqPi3oG5vOXA==
@@ -4047,17 +4038,17 @@ textlint-rule-preset-ja-technical-writing@^12.1.0:
     textlint-rule-preset-jtf-style "^3.1.0"
     textlint-rule-sentence-length "^5.2.1"
 
-textlint-rule-preset-jtf-style@^3.1.0:
-  version "3.1.0"
-  resolved "https://registry.yarnpkg.com/textlint-rule-preset-jtf-style/-/textlint-rule-preset-jtf-style-3.1.0.tgz#7ce3c301432f3d850134307ba891c97213d57d0f"
-  integrity sha512-HyVbZb3fH6PzWTkUAfUS0SRfqE1n+8iiunDkHj8IE3+ji7TxajepS37aQ+UKnSGglsbQhjJMHz4HuJAMVQ/3bA==
+textlint-rule-preset-jtf-style@^3.1.0, textlint-rule-preset-jtf-style@^3.1.1:
+  version "3.1.1"
+  resolved "https://registry.yarnpkg.com/textlint-rule-preset-jtf-style/-/textlint-rule-preset-jtf-style-3.1.1.tgz#ca320a54a7fb4fc7ccc171aa068be42e90f9f1e4"
+  integrity sha512-BKZ/8VP6i6bCUvMhFyuavN09Nr4y6wnxiBrQ8fJlUZtmmkRr/iBvkx6wWO0MDI1mYjIRlZCOk3XJpINYK1RHsQ==
   dependencies:
     analyze-desumasu-dearu "^2.1.2"
     japanese-numerals-to-number "^1.0.2"
-    match-index "^1.0.3"
+    match-index "^1.0.4"
     moji "^0.5.1"
     regexp.prototype.flags "^1.5.3"
-    textlint-rule-helper "^2.3.1"
+    textlint-rule-helper "^2.6.0"
 
 textlint-rule-prh@^5.3.0:
   version "5.3.0"
@@ -4277,15 +4268,6 @@ unist-util-visit-parents@^6.0.0:
   dependencies:
     "@types/unist" "^3.0.0"
     unist-util-is "^6.0.0"
-
-unist-util-visit@^2.0.3:
-  version "2.0.3"
-  resolved "https://registry.yarnpkg.com/unist-util-visit/-/unist-util-visit-2.0.3.tgz#c3703893146df47203bb8a9795af47d7b971208c"
-  integrity sha512-iJ4/RczbJMkD0712mGktuGpm/U4By4FfDonL7N/9tATGIF4imikjOuagyMY53tnZq3NP6BcmlrHhEKAfGWjh7Q==
-  dependencies:
-    "@types/unist" "^2.0.0"
-    unist-util-is "^4.0.0"
-    unist-util-visit-parents "^3.0.0"
 
 unist-util-visit@^5.0.0:
   version "5.1.0"
