@@ -487,13 +487,13 @@
   resolved "https://registry.yarnpkg.com/@opentelemetry/api/-/api-1.9.1.tgz#c1b0346de336ba55af2d5a7970882037baedec05"
   integrity sha512-gLyJlPHPZYdAk1JENA9LeHejZe1Ti77/pTeFm/nMXmQH/HFZlcS/O2XJB+L8fkbrNSqhdtlvjBVjxwUYanNH5Q==
 
-"@secretlint/config-creator@15.1.0":
-  version "15.1.0"
-  resolved "https://registry.yarnpkg.com/@secretlint/config-creator/-/config-creator-15.1.0.tgz#8752d541cdf1329b28c7629a06680c05549bdb87"
-  integrity sha512-yZWAz8MK1jV8s4tXIPzARe9F7udfPQPa9lBwdXyEMr0V5h/cIA5HiNck2S5ar9ouiMFpeelKHKeoCHo4v10+aw==
+"@secretlint/config-creator@15.2.0":
+  version "15.2.0"
+  resolved "https://registry.yarnpkg.com/@secretlint/config-creator/-/config-creator-15.2.0.tgz#20a7e01d21badcdf330a1aab632eb1e36e441051"
+  integrity sha512-UnjnUxjZsJf+UUThZG894f3z6I1/CKlwFD3BO2WxdKd8oc8+FWv7GUq/emShjZN8Vz3P7UGBvF1v8YW5UEeLWw==
   dependencies:
-    "@secretlint/core" "15.1.0"
-    "@secretlint/types" "15.1.0"
+    "@secretlint/core" "15.2.0"
+    "@secretlint/types" "15.2.0"
 
 "@secretlint/config-loader@13.1.0":
   version "13.1.0"
@@ -507,15 +507,15 @@
     debug "^4.4.3"
     rc-config-loader "^4.1.4"
 
-"@secretlint/config-loader@15.1.0":
-  version "15.1.0"
-  resolved "https://registry.yarnpkg.com/@secretlint/config-loader/-/config-loader-15.1.0.tgz#0d15c44089235ccf9d1155da5ee8f4861b5c2404"
-  integrity sha512-CVTRMgQ2OxiTJHK2+xXgvWBHZl/fufcwhqpH50Ezs20A3e6KXpFzhYBi+iTjZPkpy0eoPOhMw1y7m9wUWHn3qQ==
+"@secretlint/config-loader@15.2.0":
+  version "15.2.0"
+  resolved "https://registry.yarnpkg.com/@secretlint/config-loader/-/config-loader-15.2.0.tgz#3f0ab7a6f6c7adb39fdff45891077e9e74c5682d"
+  integrity sha512-CncakmMyzRrmg4l3fbIfDjd+kIgg9rbnQDtC1IsKgKvUih0q+0iABJFdWGt986Dok5SMQW/ycSDG4Hf05hzJSQ==
   dependencies:
-    "@secretlint/core" "15.1.0"
-    "@secretlint/profiler" "15.1.0"
-    "@secretlint/resolver" "15.1.0"
-    "@secretlint/types" "15.1.0"
+    "@secretlint/core" "15.2.0"
+    "@secretlint/profiler" "15.2.0"
+    "@secretlint/resolver" "15.2.0"
+    "@secretlint/types" "15.2.0"
     debug "^4.4.3"
     rc-config-loader "^5.0.1"
 
@@ -529,13 +529,13 @@
     debug "^4.4.3"
     structured-source "^4.0.0"
 
-"@secretlint/core@15.1.0":
-  version "15.1.0"
-  resolved "https://registry.yarnpkg.com/@secretlint/core/-/core-15.1.0.tgz#e8de7cbaa58c9f702984dd4a41a8b4cc896930a2"
-  integrity sha512-HV6W5bj++fhv4Jt49btgiDDl9NWm2A1ctOgPpyZbAvowUNtZ67aJfC9qtw5uyO2mX1E4/Ccw01H/w3aOQPprsQ==
+"@secretlint/core@15.2.0":
+  version "15.2.0"
+  resolved "https://registry.yarnpkg.com/@secretlint/core/-/core-15.2.0.tgz#28cba1c6929e41a36693dd7907c937482dfdcdfd"
+  integrity sha512-2hDan3YCQjDZOfZZR/c/nmp8BFeTLRUXi7ovvxUt2HW90ACZBx69lg6nxlLm1hxP7AQFSmddzyk7w48lBrjNCA==
   dependencies:
-    "@secretlint/profiler" "15.1.0"
-    "@secretlint/types" "15.1.0"
+    "@secretlint/profiler" "15.2.0"
+    "@secretlint/types" "15.2.0"
     "@textlint/regexp-string-matcher" "^2.0.3"
     debug "^4.4.3"
     picomatch "^4.0.7"
@@ -557,27 +557,28 @@
     table "^6.9.0"
     terminal-link "^5.0.0"
 
-"@secretlint/formatter@15.1.0":
-  version "15.1.0"
-  resolved "https://registry.yarnpkg.com/@secretlint/formatter/-/formatter-15.1.0.tgz#a1fb5ba6d13ed298dc9eb56b1aab99c514930d56"
-  integrity sha512-ZakkOlEVoH8buC2QnAiQWaiqiYysGt5pLyfSpdMwXaN7fsW83lTck+6aFEHPYVkhFUlCHpmIfZTs1JY4AanCfA==
+"@secretlint/formatter@15.2.0":
+  version "15.2.0"
+  resolved "https://registry.yarnpkg.com/@secretlint/formatter/-/formatter-15.2.0.tgz#bfbf7da019732bac59b61dd5e38baaa1b1302464"
+  integrity sha512-wWRlS4j5R+E/1VfS7FOyrmQ/jfRMER/2ORTZKChxCWUOVLu2sY1/rZwdpXNTjmltjVmG2fD5iUHdJqkQotHRgA==
   dependencies:
-    "@secretlint/resolver" "15.1.0"
-    "@secretlint/types" "15.1.0"
+    "@secretlint/core" "15.2.0"
+    "@secretlint/resolver" "15.2.0"
+    "@secretlint/types" "15.2.0"
     debug "^4.4.3"
     js-yaml "^5.5.0"
 
-"@secretlint/node@15.1.0":
-  version "15.1.0"
-  resolved "https://registry.yarnpkg.com/@secretlint/node/-/node-15.1.0.tgz#5f55be0f5e8e046901846dad3faddb7fea5d688e"
-  integrity sha512-H8AAq7unznxPUCbpyuEfj/q8tVgcJmA88cheJWLbUJi5wI5ULMaPBXK0kMiw052FuCy6d7WShU4WBlyPEk4xrg==
+"@secretlint/node@15.2.0":
+  version "15.2.0"
+  resolved "https://registry.yarnpkg.com/@secretlint/node/-/node-15.2.0.tgz#3b9536f89e6aca455ad6219da1519ce5bab10590"
+  integrity sha512-J/FC8CkswjwX4RowMHq1Hywhd3KeMnGXVLKinIudNTwxLPgZ0KAo/o8XN5nWTXZqq1vhB1hcGxoW+LC9MS87zQ==
   dependencies:
-    "@secretlint/config-loader" "15.1.0"
-    "@secretlint/core" "15.1.0"
-    "@secretlint/formatter" "15.1.0"
-    "@secretlint/profiler" "15.1.0"
-    "@secretlint/source-creator" "15.1.0"
-    "@secretlint/types" "15.1.0"
+    "@secretlint/config-loader" "15.2.0"
+    "@secretlint/core" "15.2.0"
+    "@secretlint/formatter" "15.2.0"
+    "@secretlint/profiler" "15.2.0"
+    "@secretlint/source-creator" "15.2.0"
+    "@secretlint/types" "15.2.0"
     debug "^4.4.3"
 
 "@secretlint/node@^13.0.6":
@@ -599,20 +600,20 @@
   resolved "https://registry.yarnpkg.com/@secretlint/profiler/-/profiler-13.1.0.tgz#2c81d83480e66ee78e222a954cf75e1a71bef07b"
   integrity sha512-Ss/n6FduYkhLLaqDP/CSH5i6Q3YpGd+x2CAnZWxjm9uvJbZpO8eiSnqqORayHC+FcoW3PwS/9wWbHmfEQ7noYw==
 
-"@secretlint/profiler@15.1.0":
-  version "15.1.0"
-  resolved "https://registry.yarnpkg.com/@secretlint/profiler/-/profiler-15.1.0.tgz#c94b6c27b6899a95e2a0c63b25fbf3f3f0f5b9e2"
-  integrity sha512-oyMgswL3BbZDKCR2d92B41bLB1qglze9tl/HDfabl0jIjVMVlmhoXlZrdofzD/0XcTlPdgh/W0aIpi0mrcLy0w==
+"@secretlint/profiler@15.2.0":
+  version "15.2.0"
+  resolved "https://registry.yarnpkg.com/@secretlint/profiler/-/profiler-15.2.0.tgz#a2c19765163c8348004f2358e61b23d4cbd620c8"
+  integrity sha512-cwtUQ7UAD0jWvaTjDXtfoQisjAJqzW6AZZdeP5F6ESq7Hfo8vb7HG8ZUOyfz1H/c6h+Md/YUteHlQOE5myWNwA==
 
 "@secretlint/resolver@13.1.0":
   version "13.1.0"
   resolved "https://registry.yarnpkg.com/@secretlint/resolver/-/resolver-13.1.0.tgz#f4038b019d94bcb9d8dee198e0127b05f6fb30b9"
   integrity sha512-wzhzZpJsZFOFO2mHMGW38vinI2FgzOKxDXGvz9KCio/YEFckAbLwK5Gda2d37POtWTRMXXVCf0ijHhM9GRdSdQ==
 
-"@secretlint/resolver@15.1.0":
-  version "15.1.0"
-  resolved "https://registry.yarnpkg.com/@secretlint/resolver/-/resolver-15.1.0.tgz#744987d2582ce65101d7272fc3d8f77db7b73b31"
-  integrity sha512-1npiB8VtyzfIo+RhP+hFwV9USLtjH0rvWIErfVzBObzbYWxw6+MFmaNFwgyLCclO1VXG3SEFhxLEW4rr6A9PNg==
+"@secretlint/resolver@15.2.0":
+  version "15.2.0"
+  resolved "https://registry.yarnpkg.com/@secretlint/resolver/-/resolver-15.2.0.tgz#2f815e66ff8d23751dc6c5ee4d174c709ffa3db4"
+  integrity sha512-VxYC2AovUUoSZmBL0dxUvZh2wF6J0vjrxLtVBDP9KbMXvEcVVGVvW+IvVXE/lr1xVc3Ir2NbH/ez3HyTxwwi5A==
 
 "@secretlint/secretlint-rule-preset-recommend@^13.0.6":
   version "13.1.0"
@@ -627,28 +628,27 @@
     "@secretlint/types" "13.1.0"
     istextorbinary "^9.5.0"
 
-"@secretlint/source-creator@15.1.0":
-  version "15.1.0"
-  resolved "https://registry.yarnpkg.com/@secretlint/source-creator/-/source-creator-15.1.0.tgz#e2badbc41addec0dd6ff6401971a4f7c94d58a8d"
-  integrity sha512-xAClF42Mh4F1ubMyfa+NmIA3J5R5Vj2+69p1PwEsj3CG0VzBlG7hHAJGlPh2UGFV8yyTW1yjCt9TmniGcSZ9Ow==
+"@secretlint/source-creator@15.2.0":
+  version "15.2.0"
+  resolved "https://registry.yarnpkg.com/@secretlint/source-creator/-/source-creator-15.2.0.tgz#c6bd464801e269191780eb0b8ac750b5961315cb"
+  integrity sha512-U0WuDKcVZlQOVtgfx3ONUtvRz0iEtwnuSwNOlFDBoFddRsKlngjHaEkTVvVSL+B1qsGyPLaRHpvNxTDeWE1c2g==
   dependencies:
-    "@secretlint/types" "15.1.0"
-    istextorbinary "^9.5.0"
+    "@secretlint/types" "15.2.0"
 
 "@secretlint/types@13.1.0":
   version "13.1.0"
   resolved "https://registry.yarnpkg.com/@secretlint/types/-/types-13.1.0.tgz#a507add36d7fa736f359a017f8fe14fa8d297968"
   integrity sha512-ZslrDXhpdfqp9Kp+9XZO5M/ehiwuIRCbjGZumfmE8crCvKqszirQKBxM4HPPsoWFUlf3H/eCNxx8vE93KY5I4g==
 
-"@secretlint/types@15.1.0":
-  version "15.1.0"
-  resolved "https://registry.yarnpkg.com/@secretlint/types/-/types-15.1.0.tgz#c70e530ac33384f729ac4a7018ec08b07f95b5a2"
-  integrity sha512-5BK7yGI/2Vaz5M8FYqSCVvBwIAXitPFy4WOgkFS9uQMsdk2iZdqYJ51+3DWx8e+R05Q46wqQ0yVS3q5WzliGsg==
+"@secretlint/types@15.2.0":
+  version "15.2.0"
+  resolved "https://registry.yarnpkg.com/@secretlint/types/-/types-15.2.0.tgz#c2bdea63fe0d20cfc81a4d41576a0367ea304e3d"
+  integrity sha512-CoZaZF7eq0K/vn2NUtsIz7SqpMCrEzaJKDCNYf1jStAoeH1emnCU9InYWNnMetr3zck3a6oL2K2g2pZttEMGsA==
 
-"@secretlint/walker@15.1.0":
-  version "15.1.0"
-  resolved "https://registry.yarnpkg.com/@secretlint/walker/-/walker-15.1.0.tgz#0b950645812f189b72b9aa3137cda1b3abb62a22"
-  integrity sha512-JpDEhcQBxrB2qpOtCHcvZ3IIkpjCZX0WWeKnzRGyb4m3Fo9Yq/LPH3rEO0DS4eUwUcpDnoTQ7P1nQPAaF2oG5Q==
+"@secretlint/walker@15.2.0":
+  version "15.2.0"
+  resolved "https://registry.yarnpkg.com/@secretlint/walker/-/walker-15.2.0.tgz#a6fc0ef1f1fd7b6c731972c038df9b1ce69f139f"
+  integrity sha512-KEtDzZKFDUKsR57xqf6maiBkUohP7P09YnuKboyFHzRJLz+pspVmQXdBGEGjT6iRXwKzxozeP84Ahsu1QJMcOQ==
 
 "@shikijs/core@4.5.0":
   version "4.5.0"
@@ -3560,17 +3560,17 @@ sanitize-html@^2.18.1:
     parse-srcset "^1.0.2"
     postcss "^8.5.27"
 
-secretlint@^15.1.0:
-  version "15.1.0"
-  resolved "https://registry.yarnpkg.com/secretlint/-/secretlint-15.1.0.tgz#2c5424b832ed338d8f0af972e7e9f554b1fedc07"
-  integrity sha512-MFjpYAxiTeoAfYWfRgbyQU+/OplSgKdzwU0Annult1UFD2y8fY1tSWV/w1Qr4Vt/NyCO/hAXLl5l6+B7J4oPaw==
+secretlint@^15.2.0:
+  version "15.2.0"
+  resolved "https://registry.yarnpkg.com/secretlint/-/secretlint-15.2.0.tgz#1aaa695ad8046099cac1debf570b2568ca7b1456"
+  integrity sha512-AV2bjgbNl+w5CX4ITLFzvJgrKBTMptovPSaKHsyGD/KKP6h8kdi2tZ25PLHTkp3TZ8rZ0zPnDvUTwjz5RJ7jGA==
   dependencies:
-    "@secretlint/config-creator" "15.1.0"
-    "@secretlint/formatter" "15.1.0"
-    "@secretlint/node" "15.1.0"
-    "@secretlint/profiler" "15.1.0"
-    "@secretlint/resolver" "15.1.0"
-    "@secretlint/walker" "15.1.0"
+    "@secretlint/config-creator" "15.2.0"
+    "@secretlint/formatter" "15.2.0"
+    "@secretlint/node" "15.2.0"
+    "@secretlint/profiler" "15.2.0"
+    "@secretlint/resolver" "15.2.0"
+    "@secretlint/walker" "15.2.0"
     debug "^4.4.3"
 
 semver@^7.5.4:
